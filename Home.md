@@ -1,7 +1,15 @@
 Welcome to 'Improving OpenStreetMap with JOSM'
 
+## What you will need
+
+* A Windows or Mac computer that is connected to the internet
+* A mouse (not technically required but very, very convenient)
+* An OpenStreetMap account
+* Some experience editing OpenStreetMap on osm.org
+
 ## What is JOSM
 
+JOSM stands for Java OpenStreetMap Editor. (I don't know what happened to the 'E'.) It is a desktop program to edit OpenStreetMap. Editing with JOSM is in some ways similar to editing OSM on the web site, but JOSM offers more advanced features. This comes at a cost: JOSM is harder to learn. Fear not, we will take the first steps today!
 
 ## Downloading and installing
 
@@ -29,9 +37,28 @@ If you hold the left mouse button, you can draw a box on the map, to indicate th
 
 --> Select an area you are familiar with and click 'Download'
 
-JOSM will now download the map data from OSM and show it to you.
+JOSM will now download the map data from OSM.
+
+### Finding your way around
+
+Once the data is downloaded, it is rendered on the JOSM map.
 
 ![](https://user-images.githubusercontent.com/120452/49472855-b9a8bd80-f7cd-11e8-9556-651419ed4a01.png)
+
+Next to the map, you will see a group of small windows ('panels') on the right. These show you information about the downloaded map data and the individual elements (nodes, ways, relations) in that data.
+
+You can move around the map in the following ways:
+
+* Turn the scroll wheel to zoom in and out
+* Hold the right mouse button and move to pan the map
+* Click the left button on an element to select it
+
+Take some time to get familiar with moving around the map.
+
+When you select an element, it will turn red in color. You will see some information appear on the right. The most important are the tags. For example, if you select a road, it may show `highway` as a key and `primary` as a value. (We will write this as `highway=primary`.)
+
+![](https://user-images.githubusercontent.com/120452/49473889-7b60cd80-f7d0-11e8-9b3e-8ecafefe9814.png)
+
 
 
 
