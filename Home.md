@@ -17,8 +17,6 @@ JOSM requires Java to run. https://java.com/ has information on how to get Java.
 
 You can download JOSM itself from https://josm.openstreetmap.de/. There are downloads for Windows and Mac, as well as some more detailed instructions for each platform.
 
-## First steps
-
 --> Launch JOSM
 
 When you launch JOSM for the first time, you will see a window much like this:
@@ -27,7 +25,7 @@ When you launch JOSM for the first time, you will see a window much like this:
 
 If you've edited OSM on the osm.org web site before, you may feel a little lost. Unlike the web editor iD, JOSM  needs you to download some OSM map data first, before you can edit. So let's do that right now.
 
-### Downloading some OpenStreetMap data
+## Downloading some OpenStreetMap data
 
 --> Click the 'Download' button (third from the left, with the green arrow pointing down)
 
@@ -41,7 +39,7 @@ If you hold the left mouse button, you can draw a box on the map, to indicate th
 
 JOSM will now download the map data from OSM.
 
-### Finding your way around
+## Finding your way around
 
 Once the data is downloaded, it is rendered on the JOSM map.
 
@@ -75,21 +73,12 @@ Ahh, much better!
 
 Now, let's make our first edit.
 
-### Your First Edit
+## Your First Edit
 
-For our first edit, we will add a building outline.
+[Follow this link](https://josm.openstreetmap.de/wiki/Introduction) for the guide to your first edit!
 
---> Navigate around the map 
+## Uploading
 
-### Logging in to OpenStreetMap
+See [here](### Logging in to OpenStreetMap
 
-
-
-
-## Editing Basics
-
-### Modes: Select / Add / 
-
-## Plugins
-
-## Remote Control
+See [here](https://www.mapbox.com/mapping/getting-started/) for instructions on how to log in to OSM and upload your first edit.
